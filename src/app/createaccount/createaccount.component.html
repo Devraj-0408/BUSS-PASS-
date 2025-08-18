@@ -1,0 +1,76 @@
+<router-outlet></router-outlet>
+
+<div class="back">
+<form action="" >
+
+ <nav class="back">
+        <br>
+        <div class="nav">
+            <a id="contain" href="http://localhost:4200/" >WELCOME</a>
+            <a id="contain1" href="http://localhost:4200/">Home</a>
+            <a id="contain2" href="http://localhost:4200/login">Login</a>
+            <a id="contain3" href="?">About us</a>
+            <a id="contain4" href="?">Contact/Help</a>
+        </div>
+
+
+    <h1>CREATE ACCOUNT</h1>
+
+    <div class="form">
+
+               <div class="row mb-3">
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="full name">
+      </div>
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="class">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="collage id">
+      </div>
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="address">
+      </div>
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="route1 .......... to ..........">
+      </div>
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="date" class="form-control"  placeholder="birth date">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="adhar number">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="mobile number">
+      </div>
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="email" class="form-control"  placeholder="email">
+      </div>
+      <div class="col">
+        <input required type="password" class="form-control"  placeholder="password">
+      </div>
+      <div class="col">
+        <input required type="password" class="form-control"  placeholder="confirm password" >
+      </div>
+    </div>
+    
+            <div class="btn">
+                <button type="reset" class="btn btn-warning">reset</button> &nbsp;
+                <button (click)="register()" type="submit" class="btn btn-success">register</button>
+            </div>
+
+    </div>
+</nav>
+</form>
+
+
+</div>

@@ -1,0 +1,115 @@
+
+  .back {
+    
+      margin: 0;
+      padding: 0;
+      height: 100vh; /* Full viewport height */
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../../assets/bussbackground.avif'); /* Local image or URL */
+      background-size: cover;         /* Cover entire screen */
+      background-repeat: no-repeat;   /* Prevent repetition */
+      background-position: center;    /* Center image */
+      background-attachment: fixed;   /* Keeps image fixed on scroll */
+      
+    }
+.form{
+  margin: 3% 30% 0% 30%;
+  background-color: rgba(255, 255, 255, 0.2); /* white with 20% opacity */
+  backdrop-filter: blur(10px); /* optional: glass blur effect */
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  color: white;
+}
+input {
+      background-color: transparent !important;
+      border: none;
+      border-bottom: 1px solid white;
+      color: white;
+    }
+
+
+h2{
+    margin-left: 620px;
+    color: aliceblue;
+}
+
+.acc{
+    margin: 0% 0% 0% 45%;
+}
+
+
+
+    .nav{
+        background-color: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));/*background remove css*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+    }
+
+#contain{
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-size: x-large;
+    font-weight: bold;
+}
+#contain1{
+    margin-left: 50%;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain2{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain3{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain4{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain{
+    
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain1{
+    margin-left: 700px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain2{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain3{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain4{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain5{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}

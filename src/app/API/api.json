@@ -1,0 +1,20 @@
+{
+    
+        "data": 
+        [
+            {
+                "fullname":"devraj sanjay jawari",
+                "class":"ty",
+                "collageid":1010,
+                "address":"patan",
+                "route":"A to B",
+                "date":"01/10/2000",
+                "adharno":12345678910,
+                "mobileno":1234567890,
+                "email":"admin@123",
+                "password":"123",
+                "confirmpassword":"123"
+            }
+        ]
+    
+}

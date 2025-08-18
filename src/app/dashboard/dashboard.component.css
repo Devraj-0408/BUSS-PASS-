@@ -1,0 +1,146 @@
+
+  .back {
+        
+      margin: 0;
+      padding: 0;
+      height: 100vh; /* Full viewport height */
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../../assets/seat.jpg'); /*background remove css with picture*/
+      background-size: cover;         /* Cover entire screen */
+      background-repeat: no-repeat;   /* Prevent repetition */
+      background-position: center;    /* Center image */
+      background-attachment: fixed;   /* Keeps image fixed on scroll */
+      
+    }
+    
+    .nav{
+        background-color: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));/*background remove css*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+    }
+
+#contain{
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-size: x-large;
+    font-weight: bold;
+}
+#contain1{
+    margin-left: 50%;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain2{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain3{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain4{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain{
+    
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain1{
+    margin-left: 700px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain2{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain3{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain4{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain5{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+/*yspm logo*/
+
+  .header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    color: white;
+    margin-left: 10%;
+    margin-top: 3%;
+  }
+
+  .header img {
+    width: 130px; /* adjust size */
+    height: auto;
+    margin-right: 15px;
+  }
+
+  .header-text {
+    line-height: 1.4;
+  }
+
+  .header-text h2 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: bold;
+  }
+
+  .header-text em {
+    font-style: italic;
+    font-size: 35px;
+    display: block;
+    color: #ffd1a4;
+  }
+
+  .header-text strong {
+    display: block;
+    font-weight: bold;
+  }
+
+/* end yspm logo */
+
+
+.apply{
+    background-color: rgba(255, 182, 182, 0.3);
+  backdrop-filter: blur(5px);
+    width: 30%;
+    height: 25%;
+    border-radius: 60px 20px 60px 20px;
+    margin: 70px 0px 0px 90px;  /* top   right   bottom   left */
+}
+
+#h3std{
+    color: rgb(255, 255, 255);
+    border: white 2px;
+    margin: 0px 0px 0px 90px;  /* top   right   bottom   left */
+}
+
