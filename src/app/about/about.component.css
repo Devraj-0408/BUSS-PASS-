@@ -1,0 +1,59 @@
+
+  .back {
+        
+      margin: 0;
+      padding: 0;
+      height: 100vh; /* Full viewport height */
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../../assets/seat.jpg'); /*background remove css with picture*/
+      background-size: cover;         /* Cover entire screen */
+      background-repeat: no-repeat;   /* Prevent repetition */
+      background-position: center;    /* Center image */
+      background-attachment: fixed;   /* Keeps image fixed on scroll */
+      
+    }
+    
+    .nav{
+        background-color: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));/*background remove css*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+    }
+
+
+#contain{
+    font-size: x-large;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain1{
+    margin-left: 700px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain2{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain3{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain4{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+#contain5{
+    margin-left: 20px;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}

@@ -1,0 +1,22 @@
+<div class="back">
+  
+  <form action="" class="form">
+    
+      <nav class="back">
+        <br>
+        <div class="nav">
+            <a id="contain"  >ENTER PASS ID</a>
+        </div>
+        <br>
+
+        <div class="container" *ngFor="let std of Students">
+            <div class="input-box">
+            <input style="margin-left: 200%;" id="passid" class="form-control" type="text" placeholder="ENTER PASS ID" #id name="id" (ngModel)="std.id">
+            </div>
+            <button  style="margin-left: 37%;" (click)="getpass(std.id)" class="btn btn-outline-success" >View&nbsp;<i class="bi bi-eye"></i></button>
+        </div>
+        
+
+      </nav>
+  </form>
+</div>

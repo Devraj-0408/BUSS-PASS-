@@ -1,0 +1,114 @@
+{
+  "data": [
+    {
+      "fullname": "A",
+      "class": "drtu",
+      "clgid": "rtrydty",
+      "address": "at post new peth patan415206",
+      "route1": null,
+      "route2": null,
+      "date": "2025-10-04",
+      "adhar": 7858758725,
+      "mobile": 9975560545,
+      "email": "admin@123",
+      "id": "c7e2"
+    },
+    {
+      "id": "73f8",
+      "fullname": "Devraj Sanjay Jawari",
+      "class": "ed",
+      "clgid": "we",
+      "address": "at post new peth patan415206",
+      "route1": "cc",
+      "route2": "dd",
+      "date": "2025-10-08",
+      "adhar": 467866,
+      "mobile": 9975560545,
+      "email": "admin@admin.com"
+    },
+    {
+      "fullname": "misbha",
+      "class": "ty",
+      "clgid": 798,
+      "address": "skajgh",
+      "route1": "satara",
+      "date": "2025-09-18",
+      "adhar": -29,
+      "mobile": 9975560545,
+      "email": "admin@admin.com",
+      "id": "88cf"
+    },
+    {
+      "id": "5c49",
+      "fullname": "Arman",
+      "class": "ty",
+      "clgid": 65,
+      "address": "karad",
+      "route1": "karad",
+      "date": "2025-09-05",
+      "adhar": 2216640139,
+      "mobile": 8530392655,
+      "email": "armanshikalgar05@gmail.com"
+    },
+    {
+      "id": "c285",
+      "fullname": "Devraj Sanjay Jawari",
+      "class": "TY",
+      "clgid": 54,
+      "address": "at post new peth patan415206",
+      "route1": "SATARA",
+      "date": "2006-02-04",
+      "adhar": 769096404218,
+      "mobile": 9975560545,
+      "email": "devrajjawari7@gmail.com"
+    },
+    {
+      "id": "ad30",
+      "fullname": "Devraj Sanjay Jawari",
+      "class": "ty",
+      "clgid": 54,
+      "address": "at post new peth patan415206",
+      "route1": "satar",
+      "date": "2025-09-17",
+      "adhar": 1225,
+      "mobile": 9975560545,
+      "email": "bhandareaniket25@gmail.com"
+    },
+    {
+      "id": "661c",
+      "fullname": null,
+      "class": null,
+      "clgid": null,
+      "address": null,
+      "route1": "",
+      "date": null,
+      "adhar": null,
+      "mobile": null,
+      "email": null
+    },
+    {
+      "id": "8a63",
+      "fullname": "Devraj Sanjay Jawari",
+      "class": "ty",
+      "clgid": null,
+      "address": "at post new peth patan415206",
+      "route1": "",
+      "date": null,
+      "adhar": null,
+      "mobile": 9975560545,
+      "email": null
+    },
+    {
+      "id": "2a1f",
+      "fullname": null,
+      "class": null,
+      "clgid": null,
+      "address": null,
+      "route1": null,
+      "date": null,
+      "adhar": null,
+      "mobile": null,
+      "email": null
+    }
+  ]
+}

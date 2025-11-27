@@ -1,0 +1,70 @@
+
+<div class="back">
+<form action="" #formData="ngForm" (ngSubmit)="update(formData)">
+
+ <nav class="back">
+        <br>
+        <div class="nav">
+            <a id="contain" href="http://localhost:4200/" >WELCOME</a>
+            <a id="contain1" href="http://localhost:4200/studentdata">Home</a>
+          
+        </div>
+
+
+    <h1>UPDATE ACCOUNT</h1>
+
+    <div class="form">
+
+        <div class="row mb-3">
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="full name" name="fullname" [(ngModel)]="student.fullname">
+      </div>
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="class" name="class" [(ngModel)]="student.class">
+      </div>
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="collage id" name="clgid" [(ngModel)]="student.clgid">
+      </div>
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="address" name="address" [(ngModel)]="student.address">
+      </div>
+        <div class="col">
+        <input required type="text" class="form-control"  placeholder="route from" #route1 name="route1" [(ngModel)]="student.route1">
+      </div>
+
+    
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="date" class="form-control"  placeholder="birth date" #date name="date" [(ngModel)]="student.date">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="adhar number" #adhar name="adhar" [(ngModel)]="student.adhar">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="mobile number" #mobile name="mobile" [(ngModel)]="student.mobile">
+      </div>
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="email" class="form-control"  placeholder="email" #email name="email" [(ngModel)]="student.email">
+      </div>
+      
+    </div>
+    
+            <div class="btn">
+                <button type="reset" class="btn btn-warning">reset</button> &nbsp;
+                <button class="btn btn-success" >UPDATE</button>
+            </div>
+
+    </div>
+</nav>
+</form>
+
+
+</div>

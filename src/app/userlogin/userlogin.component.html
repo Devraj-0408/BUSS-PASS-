@@ -1,0 +1,44 @@
+<div class="back">
+        <form (ngSubmit)="login()">
+            <nav class="back">
+        <br>
+        <div class="nav">
+            <a id="contain" href="http://localhost:4200/" >WELCOME</a>
+            <a id="contain1" href="http://localhost:4200/">Home</a>
+            <a id="contain2" href="http://localhost:4200/account">Registration</a>
+            <a id="contain3" href="http://localhost:4200/about">About us</a>
+            <a id="contain4" href="http://localhost:4200/contact">Contact/Help</a>
+        </div>
+
+        <br><br><br><br>
+
+        <h2>ADMIN LOGIN....!</h2>
+
+        <div class="form">
+            
+
+            <div class="form-group">
+                <input [(ngModel)]="user" name="user" id="input" class="form-control" type="email" placeholder="username or email"><br>
+                <input [(ngModel)]="pass" name="pass" id="input" class="form-control" type="password" placeholder="password"><br>
+            </div>
+
+            <div class="btn">
+               <button class="btn btn-warning" type="reset">reset</button>&nbsp;
+               <button type="submit" class="btn btn-success">login</button>  
+            </div>
+            </div>
+            
+        </nav>
+        </form>
+
+      
+</div>
+
+
+
+
+
+
+
+
+

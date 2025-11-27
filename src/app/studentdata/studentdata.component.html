@@ -1,0 +1,66 @@
+<div class="back">
+  
+  <form action="" class="form" >
+    
+      <nav class="back">
+        <br>
+        <div class="nav">
+            <a id="contain" href="http://localhost:4200/studentdata" >WELCOME</a>
+            <a id="contain1" href="http://localhost:4200/adminlogin">Home</a>
+            <a id="contain4" href="http://localhost:4200/contact">Contact/Help</a>
+        </div>
+
+        <div class="tab">
+          <table id="marg" class="table table-bordered table-striped table-hover align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th scope="col">id</th>
+            <th scope="col">Full Name</th>
+            <th scope="col">Class</th>
+            <th scope="col">College ID</th>
+            <th scope="col">Address</th>
+            <th scope="col">From</th>
+            <th scope="col">Destination</th>
+            <th scope="col">Date</th>
+            <th scope="col">Aadhar Number</th>
+            <th scope="col">Mobile Number</th>
+            <th scope="col">Email</th>
+            <th scope="col">View Pass</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let std of Students">
+            <td>{{std.id}}</td>
+            <td>{{std.fullname}}</td>
+            <td>{{std.class}}</td>
+            <td>{{std.clgid}}</td>
+            <td>{{std.address}}</td>
+            <td>{{std.route1}}</td>
+            <td>YSPM-SATARA</td>
+            <td>{{std.date}}</td>
+            <td>{{std.adhar}}</td>
+            <td>{{std.mobile}}</td>
+            <td>{{std.email}}</td>
+                        
+            <td><button class="btn btn-outline-primary" (click)="getpass(std.id)"><i class="bi bi-eye"></i></button></td>
+           
+             <td>
+                <button class="btn btn-outline-warning" (click)="update(std.id)"><i class="bi bi-pencil-square"></i></button> | 
+                <button class="btn btn-outline-danger" (click)="delete(std.id)" ><i class="bi bi-trash"></i></button>
+            </td>
+            
+          </tr>
+        </tbody>
+      </table>
+        </div>
+
+
+
+
+
+      </nav>
+  </form>
+</div>
+
+

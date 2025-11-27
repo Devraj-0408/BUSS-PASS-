@@ -1,0 +1,76 @@
+<router-outlet></router-outlet>
+
+<div class="back">
+<form action="" #formData="ngForm" (ngSubmit)="register(formData)">
+
+ <nav class="back">
+        <br>
+        <div class="nav">
+            <a id="contain" href="http://localhost:4200/" >WELCOME</a>
+            <a id="contain1" href="http://localhost:4200/">Home</a>
+            <a id="contain2" href="http://localhost:4200/login">Login</a>
+            <a id="contain3" href="http://localhost:4200/about">About us</a>
+            <a id="contain4" href="http://localhost:4200/contact">Contact/Help</a>
+        </div>
+
+
+    <h1>PASS ACCOUNT</h1>
+
+    <div class="form">
+
+               <div class="row mb-3">
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="full name" #fullname name="fullname" (ngModel)="fullname">
+      </div>
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="class" #class name="class" (ngModel)="class">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="collage id" #clgid name="clgid" (ngModel)="clgid">
+      </div>
+    </div>                                                                          
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="address" #address name="address" (ngModel)="address">
+      </div>
+      <div class="col">
+        <input required type="text" class="form-control"  placeholder="route from" #route1 name="route1" (ngModel)="route1">
+      </div>
+
+      <div class="col">
+        <h5>To YSPM-SATARA</h5>
+      </div>
+
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="date" class="form-control"  placeholder="birth date" #date name="date" (ngModel)="date">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="adhar number" #adhar name="adhar" (ngModel)="adhar">
+      </div>
+      <div class="col">
+        <input required type="number" class="form-control"  placeholder="mobile number" #mobile name="mobile" (ngModel)="mobile">
+      </div>
+    </div>
+<br>
+    <div class="row mb-3">
+      <div class="col">
+        <input required type="email" class="form-control"  placeholder="email" #email name="email" (ngModel)="email">
+      </div>
+  
+    </div>
+    
+            <div class="btn">
+                <button type="reset" class="btn btn-warning">reset</button> &nbsp;
+                <button  type="submit" class="btn btn-success">register</button>
+            </div>
+
+    </div>
+</nav>
+</form>
+
+
+</div>

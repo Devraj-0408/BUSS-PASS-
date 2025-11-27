@@ -1,0 +1,57 @@
+
+
+<body>
+  <form action="">
+      <div class="pass-container">
+    <div class="pass-id">Pass ID: {{student.id}}</div>
+    <table>
+      <tr>
+        <td>Category</td>
+        <td>BUSS PASS</td>
+      </tr>
+      <tr>
+        <td>Full Name</td>
+        <td>{{student.fullname}}</td>
+      </tr>
+      <tr>
+        <td>Photo</td>
+        <td class="photo"><img src="../../assets/yspm.png" alt="photo" width="40"></td>
+      </tr>
+      <tr>
+        <td>Mobile Number</td>
+        <td>{{student.mobile}}</td>
+        <td>Email</td>
+        <td>{{student.email}}</td>
+      </tr>
+      <tr>
+        <td>Identity Type</td>
+        <td>6 MONTH</td>
+        <td>Identity Card Number</td>
+        <td>{{student.clgid}}</td>
+      </tr>
+      <tr>
+        <td>Source</td>
+        <td>{{student.route1}}</td>
+        <td>Destination</td>
+        <td>YSPM-SATARA</td>
+      </tr>
+      <tr>
+        <td>From Date</td>
+        <td>----</td>
+        <td>To Date</td>
+        <td>----</td>
+      </tr>
+      <tr>
+        <td>Cost</td>
+        <td>----</td>
+        <td>Pass Creation Date</td>
+        <td>-------</td>
+      </tr>
+    </table>
+    <div class="print-btn">
+      <button onclick="window.print()">print</button>
+    </div>
+  </div>
+  </form>
+</body>
+

@@ -1,0 +1,42 @@
+
+  .back {
+        
+      margin: 0;
+      padding: 0;
+      height: 100vh; /* Full viewport height */
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../../assets/seat.jpg'); /*background remove css with picture*/
+      background-size: cover;         /* Cover entire screen */
+      background-repeat: no-repeat;   /* Prevent repetition */
+      background-position: center;    /* Center image */
+      background-attachment: fixed;   /* Keeps image fixed on scroll */
+      
+    }
+    
+    .nav{
+        background-color: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));/*background remove css*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%; 
+    }
+
+#contain{
+    margin-top: 10%;
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-size: x-large;
+    font-weight: bold;
+}
+
+
+.container {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      
+    }
+
+
+
+   
+
